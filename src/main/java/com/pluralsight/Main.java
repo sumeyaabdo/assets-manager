@@ -66,6 +66,14 @@ public class Main {
         );
 
         myAssets.add(myTruck);
+        // Add cash to the asset list
+        Cash myCash = new Cash(
+                "Emergency Cash",
+                "2026-11-30",
+                new BigDecimal("500.00")
+        );
+
+        myAssets.add(myCash);
 
         // Display all assets and their values
         for (Asset asset : myAssets) {
