@@ -8,6 +8,15 @@ public class Main {
         // Store all assets in one list
         ArrayList<Asset> myAssets = new ArrayList<>();
 
+        // Test creating an instance of an abstract class
+        /*
+        Asset testAsset = new Asset(
+                "Test Asset",
+                "2026-11-30",
+                new BigDecimal("100.00")
+        );
+         */
+
         // Add my first house
         House myHouse = new House(
                 "My House",
